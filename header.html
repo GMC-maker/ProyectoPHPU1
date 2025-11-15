@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<!--Metadatos-->
+		<meta charset="UTF-8" />
+		<meta name="author" content="Gaby Celano" />
+		<meta name="keywords" content="HTML, CSS, Bootstrap" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Titulo -->
+		<title>Gestion de Datos</title>
+		<!-- Favicon-->
+		<link rel="icon" type="image/x-icon" href="img/logo.png" />
+
+		<!--Bootstrap-->
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+			crossorigin="anonymous" />
+
+		<!--mi hoja de estilos CSS-->
+		<link href="custom.css" rel="stylesheet" />
+
+		<!--la libreria de iconos de BS-->
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+		<!--google fonts utilizados-->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Love+Ya+Like+A+Sister&display=swap"
+			rel="stylesheet" />
+	</head>
+
+	<body>
+		<div class="container-fluid">
+			<!-- barra superior fija-->
+			<div class="row superior d-flex justify-content-center justify-content-lg-end">
+				<!--text-md-start para alinear en tablet y desktop-->
+				<div class="col-auto mb-1 mb-md-0">
+					<!--mb margen botom, md es medium-->
+					603 99 99 99
+					<i class="bi bi-whatsapp me-2"></i>
+					<!--ms margin start o me margin end para el espacio entre los iconos y el texto-->
+					info@gjaacademy.com
+					<i class="bi bi-envelope ms-2"></i>
+				</div>
+			</div>
+
+			<!--barra de navegación a las otras paginas -->
+			<div class="row">
+				<nav class="navbar navbar-expand-md bg-body-tertiary">
+					<div class="container-fluid">
+						<!--logo de la pagina web o marca(brand)-->
+						<a class="navbar-brand" href="#">
+							<img
+								src="../Proyecto_U1_SGE/img/logo.png"
+								alt="GJA"
+								class="d-inline-block align-text-top"
+								width="30"
+								height="24" />
+						</a>
+						<!--el botton toggler-->
+						<button
+							class="navbar-toggler"
+							type="button"
+							data-bs-toggle="collapse"
+							data-bs-target="#navbar-toggler"
+							aria-controls="navbar-toggler"
+							aria-expanded="false"
+							aria-label="Toggle navigation">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+
+						<div class="collapse navbar-collapse" id="navbar-toggler">
+							<!-- comportamiento de la barra por defecto: "navbar-nav me-auto mb-2 mb-lg-0"-->
+							<ul class="navbar-nav d-flex justify-content-center align-items-center">
+								<!--boton de inicio/welcome -->
+								<li><a class="btn btn-group" href="index.php">Admin Page</a></li>
+								<!--Boton de la app dropdown-->
+								<!--Boton de la app dropdown - Modificado a Matrícula -->
+								<li class="nav-item dropdown">
+									<a
+										class="nav-link dropdown-toggle"
+										href="#"
+										role="button"
+										data-bs-toggle="dropdown"
+										aria-expanded="false">
+										Gestión de Datos
+									</a>
+									<ul class="dropdown-menu">
+										<!-- Elemento existente: Nueva Matrícula -->
+										<li>
+											<a class="dropdown-item" href="enrollment.php">Nueva Matrícula</a>
+										</li>
+										<!-- Elementos solicitados por el usuario -->
+										<li>
+											<a class="dropdown-item" href="list_enrollments.php"
+												>Listado Matriculados</a
+											>
+										</li>
+										<li>
+											<a class="dropdown-item" href="list_enrollments_by_level.php"
+												>Listado Matrícula por Nivel</a
+											>
+										</li>
+										<li>
+											<a class="dropdown-item" href="search_enrollment.php"
+												>Búsqueda Matrícula</a
+											>
+										</li>
+
+										<!-- Divisor para separar Matrícula de otros Registros -->
+										<li><hr class="dropdown-divider" /></li>
+										<li><a class="dropdown-item" href="student.php">Alta Estudiantes</a></li>
+										<li>
+											<a class="dropdown-item" href="list_students.php">Listado Estudiantes(Modificar/Borrar)</a>
+										</li>
+											<a class="dropdown-item" href="list_students_by_access.php">Listado Estudiantes Activos/Inactivos</a>
+										</li>
+										<li><a class="dropdown-item" href="search_students.php">Búsqueda por</a></li>
+										<li><hr class="dropdown-divider" /></li>
+										<li><a class="dropdown-item" href="teacher.php">Alta Profesores </a></li>
+										<li>
+											<a class="dropdown-item" href="list_teachers.php"
+												>Listado Profesores(Modificar/Borrar)</a
+											>
+										</li>
+										<li><a class="dropdown-item" href="modificar_teacher.php">Modificar Registro</a></li>
+										<li><hr class="dropdown-divider" /></li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</nav>
+			</div>
+		</div>
+	</body>
+</html>
